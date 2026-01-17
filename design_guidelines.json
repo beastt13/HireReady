@@ -1,0 +1,177 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "HireReady",
+      "persona": "The Neo-Academic",
+      "vibe": "Professional yet High-Energy. Trustworthy but not boring. A bridge between the university library and a tech startup accelerator.",
+      "principles": [
+        "Fusion over Imitation: Mix academic rigor with SaaS speed.",
+        "Emotion First: Anxiety reduction through clarity and encouraging visuals.",
+        "Content is King: Test questions and Resume scores are the heroes.",
+        "Zoom In: Focus on the details of the code and the resume keywords.",
+        "Negative Space: Don't clutter the mind of a stressed student."
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "code": "JetBrains Mono, monospace"
+      },
+      "weights": {
+        "headings": "font-bold (700) or font-extrabold (800)",
+        "body": "font-normal (400) or font-medium (500)",
+        "accent": "font-semibold (600)"
+      },
+      "sizes": {
+        "h1": "text-4xl md:text-6xl tracking-tight",
+        "h2": "text-3xl md:text-4xl tracking-tight",
+        "h3": "text-2xl md:text-3xl tracking-tight",
+        "body": "text-base leading-relaxed",
+        "small": "text-sm leading-normal"
+      },
+      "rules": [
+        "Never use Inter for Headings.",
+        "Use JetBrains Mono for all code snippets, test inputs, and ATS keyword matches.",
+        "Headings must be tight (tracking-tight)."
+      ]
+    },
+    "colors": {
+      "theme": "light",
+      "palette": {
+        "primary": {
+          "name": "Academic Indigo",
+          "hex": "#4F46E5",
+          "tailwind": "bg-indigo-600 text-white hover:bg-indigo-700"
+        },
+        "secondary": {
+          "name": "Energy Orange",
+          "hex": "#F97316",
+          "tailwind": "bg-orange-500 text-white hover:bg-orange-600"
+        },
+        "background": {
+          "main": "#F8FAFC",
+          "card": "#FFFFFF",
+          "sidebar": "#F1F5F9"
+        },
+        "text": {
+          "primary": "#0F172A",
+          "secondary": "#475569",
+          "muted": "#94A3B8"
+        },
+        "status": {
+          "success": "#22C55E",
+          "warning": "#EAB308",
+          "error": "#EF4444",
+          "info": "#3B82F6"
+        }
+      },
+      "gradients": {
+        "hero": "bg-gradient-to-br from-indigo-50 via-white to-orange-50",
+        "card_hover": "hover:bg-gradient-to-br hover:from-white hover:to-indigo-50/50"
+      },
+      "forbidden": [
+        "#7351B7",
+        "#1B93A4"
+      ]
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "p-6 md:p-12 lg:p-24",
+        "element_gap": "gap-6 md:gap-12",
+        "section_spacing": "py-20 md:py-32"
+      },
+      "grids": {
+        "marketing": {
+          "name": "The Tetris Grid",
+          "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+          "rules": "Use col-span-8 for hero visuals, col-span-4 for supporting text. Never fill 100% evenly."
+        },
+        "dashboard": {
+          "name": "The Bento Grid",
+          "classes": "grid grid-cols-1 md:grid-cols-4 gap-6",
+          "rules": "Dense packing. Use row-span-2 for main charts. No jagged bottoms."
+        }
+      },
+      "containers": {
+        "card": "bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300",
+        "glass_header": "bg-white/80 backdrop-blur-xl border-b border-slate-200/50 sticky top-0 z-50"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-indigo-700 transition-transform active:scale-95 shadow-lg shadow-indigo-600/20",
+        "secondary": "bg-white text-slate-900 border border-slate-200 px-8 py-3 rounded-full font-medium hover:bg-slate-50 transition-colors",
+        "ghost": "text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 px-4 py-2 rounded-lg transition-colors"
+      },
+      "inputs": {
+        "default": "bg-white border border-slate-200 rounded-lg px-4 py-3 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-none",
+        "search": "pl-10 bg-slate-50 border-transparent focus:bg-white"
+      },
+      "cards": {
+        "feature": "group relative overflow-hidden bg-white p-8 rounded-2xl border border-slate-200 hover:border-indigo-200 transition-all",
+        "stat": "bg-white p-6 rounded-xl border border-slate-100 shadow-sm flex flex-col justify-between"
+      },
+      "visual_enhancers": {
+        "tracing_beam": "Use for 'Premium' or 'Recommended' test cards. Animate a gradient border.",
+        "noise_texture": "Apply a subtle noise texture opacity-5 to the main background to kill digital flatness.",
+        "glassmorphism": "Use for the Resume Upload overlay and Sticky Navigation."
+      }
+    },
+    "assets": {
+      "images": {
+        "hero_student": {
+          "url": "https://images.unsplash.com/photo-1675664533677-2f3479b85c20?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxjb2xsZWdlJTIwc3R1ZGVudCUyMGNvZGluZyUyMGxhcHRvcHxlbnwwfHx8fDE3Njg2NTUzNDR8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Student focused on coding test",
+          "usage": "Landing Page Hero"
+        },
+        "workspace_context": {
+          "url": "https://images.unsplash.com/photo-1760346546718-cf729117d7f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjB0ZWNoJTIwb2ZmaWNlJTIwd29ya3NwYWNlfGVufDB8fHx8MTc2ODY1NTM0NXww&ixlib=rb-4.1.0&q=85",
+          "alt": "Modern tech office environment",
+          "usage": "Company Library Header"
+        },
+        "resume_visual": {
+          "url": "https://images.unsplash.com/photo-1635442962671-584193cdf451?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwcmVzdW1lJTIwZG9jdW1lbnR8ZW58MHx8fHwxNzY4NjU1MzQ3fDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Clean resume document",
+          "usage": "ATS Scanner Section"
+        },
+        "logos": {
+          "google": "https://images.unsplash.com/photo-1572059002053-8cc5ad2f4a38?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxnb29nbGUlMjBjb21wYW55JTIwbG9nbyUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg2NTUzNjN8MA&ixlib=rb-4.1.0&q=85",
+          "amazon": "https://images.unsplash.com/photo-1704204656144-3dd12c110dd8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwzfHxhbWF6b24lMjBjb21wYW55JTIwbG9nbyUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg2NTUzNjV8MA&ixlib=rb-4.1.0&q=85",
+          "microsoft": "https://images.unsplash.com/photo-1671944378859-08bcfa15a280?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxtaWNyb3NvZnQlMjBjb21wYW55JTIwbG9nbyUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg2NTUzNjd8MA&ixlib=rb-4.1.0&q=85"
+        }
+      },
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px, rounded ends. Use 'text-indigo-600' for active icons."
+      }
+    },
+    "motion": {
+      "transitions": "transition-all duration-300 ease-out",
+      "hover": "hover:-translate-y-1 hover:shadow-lg",
+      "entrance": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+      "micro_interactions": "Active states must have a scale effect (scale-95) on click."
+    },
+    "accessibility": {
+      "contrast": "Ensure all text on colored backgrounds is WCAG AA compliant. Use 'text-white' on primary buttons.",
+      "focus": "focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500",
+      "testing": "All interactive elements must have data-testid attributes."
+    },
+    "universal_guidelines": [
+      "Do not use gradients for text.",
+      "Do not center align the app container.",
+      "Use 'sonner' for toasts.",
+      "Use 'lucide-react' for icons.",
+      "Components must use named exports.",
+      "Pages must use default exports."
+    ]
+  },
+  "instructions_to_main_agent": {
+    "step_1": "Install dependencies: yarn add lucide-react framer-motion clsx tailwind-merge @radix-ui/react-slot",
+    "step_2": "Update tailwind.config.js to include the new colors (Indigo/Orange) and fonts (Manrope/Inter).",
+    "step_3": "Create the Layout wrapper with the Navbar and Footer.",
+    "step_4": "Build the Landing Page using the 'Tetris Grid' layout.",
+    "step_5": "Build the Dashboard using the 'Bento Grid' layout.",
+    "step_6": "Implement the ATS Scanner with a clean, drag-and-drop interface."
+  }
+}
